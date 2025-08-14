@@ -1,0 +1,2 @@
+#include "Person.h"
+PersonList deepCopyPersonList(PersonList pl){PersonList cp;cp.numPeople=pl.numPeople;cp.people=new Person[cp.numPeople];for(int i=0;i<cp.numPeople;i++)cp.people[i]=pl.people[i];return cp;}
